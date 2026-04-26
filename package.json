@@ -1,0 +1,34 @@
+{
+  "name": "background-bash",
+  "version": "0.1.0",
+  "description": "Detached background shell jobs for pi",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "background-jobs",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jayashan10/background-bash.git"
+  },
+  "homepage": "https://github.com/jayashan10/background-bash",
+  "bugs": {
+    "url": "https://github.com/jayashan10/background-bash/issues"
+  },
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  }
+}
